@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bestroyalreviews.github.io/your-astrology-language-review/sitemap.xml
